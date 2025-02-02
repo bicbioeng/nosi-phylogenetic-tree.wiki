@@ -10,13 +10,19 @@ Phylogenetic trees are crucial in many biological fields, including: ✔️ Evol
 
 ## **Types of Phylogenetic Trees**
 Phylogenetic trees are categorized based on their structure and how they represent evolutionary relationships.
-1. **Rooted vs. Unrooted Trees**
+### 1️⃣ Rooted vs. Unrooted Trees
+
+Here are the differences between rooted and unrooted trees:
+
 | **Tree Type**    | **Description** |
 |------------------|----------------|
 | **Rooted Tree**  | Shows a **common ancestor** at the base and depicts how species evolved over time. |
 | **Unrooted Tree** | Displays relationships between species **without specifying a common ancestor**. |
 
-2. **Representation-Based Classifications**
+---
+
+### 2️⃣ Representation-Based Classifications
+
 | **Tree Type**    | **Description** |
 |------------------|----------------|
 | **Cladogram**    | Shows **evolutionary relationships** but **does not indicate genetic distances**. |
